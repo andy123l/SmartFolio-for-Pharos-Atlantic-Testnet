@@ -1,0 +1,43 @@
+# Secrets - NEVER commit
+.env
+*.pem
+*.key
+secret*
+*private*
+
+# Wallet files with keys
+faucet-claim.py
+faucet-claim.js
+
+# Root-level skill files (contain wallet addresses)
+/SKILL.md
+/SKILL2.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary
+tmp/
+temp/
